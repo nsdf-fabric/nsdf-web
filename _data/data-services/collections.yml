@@ -64,7 +64,9 @@
   size: ""
   access: ""
   dashboard_links:
-    - coming_soon: "true"
+    - label: "LLC2160"
+      url: "https://dashboard.nationalsciencedatafabric.org/nasa-oceanic/"
+
     #- label: "NASA"
     #  url: "https://chpc3.nationalsciencedatafabric.org:11957/app"
   data_links:
@@ -117,7 +119,6 @@
       url: "https://scientistcloud.com/portal/public/index.php?folder=SOMOSPIE+Project"
     - label: "GEOtiled"
       url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/B33F4X"
-
 
 - image: /assets/nsdf/use_cases/a4nn.png
   tag: "Materials"

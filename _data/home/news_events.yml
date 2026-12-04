@@ -1,3 +1,9 @@
+- href: /news/event-chess-webinar/
+  image: /assets/nsdf/news/chess-webinar.png
+  date: January 2027
+  title: "Webinar on the Award-Winning CHESS–ORNL Autonomous Experiment"
+  description: "The team behind the award-winning CHESS–ORNL autonomous experiment will explain how it works in a free public webinar on Friday, January 15, 2027."
+
 - href: /news/news-ETP4HPC-keynote/
   image: /assets/nsdf/news/ETP4HPC-conf.jpg
   date: December 2026
@@ -15,9 +21,3 @@
   date: October 2026
   title: "NSDF Summit 2026 Brings Research Community Together in Chicago to Advance Federated Autonomous Science"
   description: "NSDF brought together researchers, national laboratory scientists, academic leaders, and research infrastructure experts on October 19, 2026."
-
-- href: /news/nitm-hpc-stewardship/
-  image: /assets/nsdf/news/nitm-HPC-stewardship.jpg
-  date: October 2026
-  title: "Turning HPC Stewardship into Research Opportunities"
-  description: "Integrating HPC into classrooms at smaller institutions relies on strong ecosystem support (such as low-friction onboarding, responsive human help, and curated datasets) rather than just advanced hardware."

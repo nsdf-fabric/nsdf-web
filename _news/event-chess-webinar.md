@@ -1,7 +1,9 @@
 ---
 title: "Webinar on the Award-Winning CHESS–ORNL Autonomous Experiment"
 sort_date: 2027-01-15
-image: /assets/nsdf/news/chess-webinar.png
+headerimage: /assets/nsdf/news/chess-webinar.png
+headerimage_alt: "chess-img"
+image: /assets/nsdf/news/chess-webinar-2.png
 image_alt: ""
 description: "The team behind the award-winning CHESS–ORNL autonomous experiment will explain how it works in a free public webinar on Friday, January 15, 2027"
 type: event
@@ -11,6 +13,18 @@ event_date_abbr: "JAN"
 event_day: "15"
 location: "Online via Zoom"
 link: '<a href="https://tennessee.zoom.us/webinar/register/WN_O1CREXgER1ePkhxfNbImUA" target="_blank"> Register Here </a>'
+featured_event: true
+featured: true
+featured_points:
+  - icon: "✦"
+    title: "Award-Winning Collaboration"
+    text: "Highlighting the 2026 HPCwire Award-winning partnership connecting the CHESS beamline in New York to AI active-learning services at ORNL."
+  - icon: "⚙︎"
+    title: "Autonomous Experimentation"
+    text: "Exploring how AI analyzed real-time X-ray diffraction data to guide over 500 measurements across 12+ hours with with no manual intervention."
+  - icon: "♜"
+    title: "End-to-End Insights & Q&A"
+    text: "Featuring four focused talks from ORNL, CHESS, and UT researchers on the science, experimental work, and computing with 25 minutes of live Q&A."
 ---
 
 ## Letting AI Run the Experiment: Webinar on January 15

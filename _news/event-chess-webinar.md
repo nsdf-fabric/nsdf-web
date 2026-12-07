@@ -1,5 +1,5 @@
 ---
-title: "Webinar on the Award-Winning CHESS–ORNL Autonomous Experiment"
+title: "News: Webinar on the Award-Winning CHESS–ORNL Autonomous Experiment"
 sort_date: 2027-01-15
 headerimage: /assets/nsdf/news/chess-webinar.png
 headerimage_alt: "chess-img"
@@ -27,16 +27,21 @@ featured_points:
     text: "Featuring four focused talks from ORNL, CHESS, and UT researchers on the science, experimental work, and computing with 25 minutes of live Q&A."
 ---
 
-## Letting AI Run the Experiment: Webinar on January 15
+## Inside an Autonomous Experiment: Webinar on January 15
 
-**The team behind the award-winning CHESS–ORNL autonomous experiment will explain how it works in a free public webinar on Friday, January 15, 2027, at 1:00 PM EST**
-The experiment earned the National Science Data Fabric (NSDF), led by the University of Tennessee, and its partners the 2026 HPCwire Editors' Choice Award for Best HPC–AI Collaboration in Academia, Government, and Industry. In the webinar, researchers from Oak Ridge National Laboratory (ORNL), the Cornell High Energy Synchrotron Source (CHESS) and UT will share the science, the experimental work and the computing behind it.
+**The team behind the award-winning CHESS–ORNL autonomous experiment will explain how it works in a free public webinar on Friday, January 15, 2027, at 1:00 PM EST**  
+  
+
+The experiment earned the National Science Data Fabric (NSDF), led by the University of Tennessee and the University of Utah, and its partners the 2026 HPCwire Editors' Choice Award for Best HPC–AI Collaboration in Academia, Government, and Industry. In the webinar, researchers from Oak Ridge National Laboratory (ORNL), the Cornell High Energy Synchrotron Source (CHESS) and the University of Tennessee (UT) will share the science, the experimental work and the computing behind it.
+
 
 
 ## About the experiment
 In June 2026, NSDF connected the CHESS beamline in New York to AI active-learning services at ORNL. As high-energy X-ray diffraction data came in, the AI analyzed each result and chose the next point to measure.
-The campaign ran for more than 12 hours and collected over 500 measurements with no manual intervention. NSDF did this without being customized for the instrument, which shows it can serve as shared, reusable infrastructure for autonomous experiments across institutions.
-The award was presented at SC26 in Chicago in November 2026. NSDF's partners in the work are CHESS, ORNL, the National Institute of Standards and Technology (NIST) and ViSOAR LLC. 
+The campaign ran for more than 12 hours and collected over 500 measurements with no manual intervention. NSDF did this without being customized for the instrument, which shows it can serve as shared, reusable infrastructure for autonomous experiments across institutions.  
+  
+
+The award was presented at SC26 in Chicago in November 2026. NSDF is co-directed by Michela Taufer of the University of Tennessee and Valerio Pascucci of the University of Utah. Its partners in the work are CHESS, ORNL, the National Institute of Standards and Technology (NIST) and ViSOAR LLC.   
 <a href="https://eecs.utk.edu/taufer-collaborators-win-hpcwire-editors-choice-award/" target="_blank">Read the award announcement.</a>
 
 ## Program ##
@@ -61,20 +66,16 @@ Four short talks cover the project from start to finish, followed by 25 minutes 
             </tr>
             <tr style="background-color: #E7F0F7">
                 <td style="padding: 8px; border-bottom: 2px solid #b3b2b2;">Computing</td>
-                <td style="padding: 8px; border-bottom: 2px solid #b3b2b2;"><b>Kin Ng</b>, University of Tennessee</td>
-            </tr>
-            <tr style="background-color: #E7F0F7">
-                <td style="padding: 8px; border-bottom: 2px solid #b3b2b2;">Overview and takeaways</td>
-                <td style="padding: 8px; border-bottom: 2px solid #b3b2b2;"><b>Michela Taufer</b>, University of Tennessee</td>
+                <td style="padding: 8px; border-bottom: 2px solid #b3b2b2;"><b>Kin Hong Ng</b>, University of Tennessee and <b>Giorgio Scorzelli</b>, University of Utah</td>
             </tr>
         </tbody>
     </table>
 </div>
 
-*Michela Taufer, the MathWorks Professor in UT's Min H. Kao Department of Electrical Engineering and Computer Science and lead developer of NSDF, will moderate.*
+**Michela Taufer**, the MathWorks Professor in UT’s Min H. Kao Department of Electrical Engineering and Computer Science, and **Valerio Pascucci**, founding Director of the Center for Extreme Data Management, Analysis, and Visualization (CEDMAV) at the University of Utah, NSDF co-directors, will moderate.
 
 ## Event details ##
-- **What:** Letting AI Run the Experiment: The Award-Winning CHESS–ORNL Collaboration. 
+- **What:** Inside an Autonomous Experiment: How AI Steered 12 Hours of X-ray Science. 
 - **When:** Friday, January 15, 2027, 1:00–2:00 PM EST. 
 - **Where:** Online via Zoom. 
 - **Register:** <a href = "https://tennessee.zoom.us/webinar/register/WN_O1CREXgER1ePkhxfNbImUA" target="_blank">https://tennessee.zoom.us/webinar/register/WN_O1CREXgER1ePkhxfNbImUA</a>  

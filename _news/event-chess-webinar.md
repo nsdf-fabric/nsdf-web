@@ -24,7 +24,7 @@ featured_points:
     text: "Exploring how AI analyzed real-time X-ray diffraction data to guide over 500 measurements across 12+ hours with with no manual intervention."
   - icon: "♜"
     title: "End-to-End Insights & Q&A"
-    text: "Featuring four focused talks from ORNL, CHESS, and UT researchers on the science, experimental work, and computing with 25 minutes of live Q&A."
+    text: "Featuring four focused talks from ORNL, CHESS, UT, and University of Utah researchers on the science, experimental work, and computing with 25 minutes of live Q&A."
 ---
 
 ## Inside an Autonomous Experiment: Webinar on January 15
@@ -32,9 +32,7 @@ featured_points:
 **The team behind the award-winning CHESS–ORNL autonomous experiment will explain how it works in a free public webinar on Friday, January 15, 2027, at 1:00 PM EST**  
   
 
-The experiment earned the National Science Data Fabric (NSDF), led by the University of Tennessee and the University of Utah, and its partners the 2026 HPCwire Editors' Choice Award for Best HPC–AI Collaboration in Academia, Government, and Industry. In the webinar, researchers from Oak Ridge National Laboratory (ORNL), the Cornell High Energy Synchrotron Source (CHESS) and the University of Tennessee (UT) will share the science, the experimental work and the computing behind it.
-
-
+The experiment earned the National Science Data Fabric (NSDF), led by the University of Tennessee and the University of Utah, and its partners the 2026 HPCwire Editors' Choice Award for Best HPC–AI Collaboration in Academia, Government, and Industry. In the webinar, researchers from Oak Ridge National Laboratory (ORNL), the Cornell High Energy Synchrotron Source (CHESS), the University of Tennessee (UT), and the University of Utah will share the science, the experimental work and the computing behind it.
 
 ## About the experiment
 In June 2026, NSDF connected the CHESS beamline in New York to AI active-learning services at ORNL. As high-energy X-ray diffraction data came in, the AI analyzed each result and chose the next point to measure.

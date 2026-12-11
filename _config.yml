@@ -5,6 +5,9 @@ collections:
   use_cases:
     output: true
     permalink: /use-cases/:name/
+  newsletters:
+    output: true
+    permalink: /newsletters/:name/
 
 defaults:
   - scope:
@@ -17,6 +20,11 @@ defaults:
       type: use_cases
     values:
       layout: use-case
+  - scope:
+      path: ""
+      type: newsletters
+    values:
+      layout: quarterly-newsletter
 
 exclude:
   - README.md

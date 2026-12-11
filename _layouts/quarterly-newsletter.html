@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<body>
+  <main class="nsdf-newsletter">
+    <header class="nsdf-newsletter-header">
+      {% if page.cover_image %}
+        <img class="newsletter-page_cover" src="{{ page.cover_image }}" alt="{{ page.cover_alt | default: page.issue_label }}" />
+      {% endif %}
+    </header>
+    {{ content }}
+  </main>
+</body>

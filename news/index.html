@@ -108,4 +108,33 @@ body-class: news-page
     </div>
   </div>
 </section>
+<!-- Newsletter Code -->
+{% assign newsletters = site.newsletters | sort: "issue_date" | reverse %}
+{% assign featured_newsletter = newsletters | where: "featured", true | first %}
+{% assign newsletter = featured_newsletter | default: newsletters.first %}
+
+{% if newsletter %}
+<section class="quarterly-newsletter-feature" aria-labelledby="nsdf-quarterly-heading">
+  <br>
+  <p class="quarterly-newsletter-eyebrow">Stay updated on NSDF</p>
+  <h2 class="quarterly-newsletter-heading" id="nsdf-quarterly-heading">Quarterly Newsletter</h2>
+  <p class="quarterly-newsletter-description">Explore recent updates, milestones, and events from the National Science Data Fabric.</p>
+
+  <div class="quarterly-newsletter-card">
+    <div class="quarterly-newsletter-card-content">
+      <p class="quarterly-newsletter-label">Latest issue</p>
+      <h3 class="quarterly-newsletter-issue">Winter / Fall 2026</h3>
+      <p class="quarterly-newsletter-summary">Discover the latest news, collaborations, events, and progress across NSDF.</p>
+      <a class="quarterly-newsletter-button" href="{{ newsletter.url | relative_url }}">Read newsletter <span aria-hidden="true">→</span></a>
+    </div>
+    <img class="quarterly-newsletter-image" src="/assets/nsdf/newsletters/fall_winter_2026.png" alt="NSDF Quarterly Newsletter — Winter / Fall 2026 cover">
+  </div>
+
+  <!-- NOTE: Will need to implement Archive later
+  <a class="quarterly-newsletter-archive" href="{{ '/newsletter/archive/' | relative_url }}">See all newsletters <span aria-hidden="true">→</span></a>
+  -->
+</section>
+{% endif %}
+
+<!-- Scripts -->
 <script src="/scripts-carousel.js" defer></script>

@@ -23,6 +23,8 @@ This issue covers a milestone season for NSDF, led by the University of Tennesse
 - **Team highlights** from NSDF partners and team members.
 - **What's next in 2027**, including our first webinar on January 15, the NSDF Fellows Program, and a new data challenge.  
   
-  
-<a href= "https://nationalsciencedatafabric.org/newsletters/newsletter-fall-winter2026/" target="_blank">Read the newsletter → </a>
+
+<a class="btn btn-light" href="https://nationalsciencedatafabric.org/newsletters/newsletter-fall-winter2026/" target="_blank">Read the newsletter →</a>
+
+
 

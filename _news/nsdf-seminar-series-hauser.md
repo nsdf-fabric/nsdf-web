@@ -10,6 +10,7 @@ event_date: "Thursday, May 2, 2024"
 event_date_abbr: "MAY"
 event_day: "02"
 location: "Virtual"
+og_image: /assets/nsdf/og/hauser_cover.jpg
 ---
 
 ## Advancing Earth System Science through Research Computing and Data Services at the NSF National Center for Atmospheric Research (NSF NCAR)

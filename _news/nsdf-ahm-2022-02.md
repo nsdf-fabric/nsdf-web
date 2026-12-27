@@ -8,6 +8,7 @@ type: event
 categories: [events, 2022]
 event_date: "February 22–23, 2022"
 location: "Scientific Computing Institute, University of Utah, Salt Lake City, UT"
+og_image: /assets/nsdf/og/valerio.jpg
 ---
 
 The first National Science Data Fabric (NSDF) in-person meeting was held on February 22–23, 2022 at the Scientific Computing Institute, University of Utah in Salt Lake City.

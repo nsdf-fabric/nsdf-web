@@ -7,6 +7,7 @@ image_alt: "NSDF and INTERSECT"
 description: "NSDF and INTERSECT showcase AI-guided autonomous experiments with runtime steering, pinpointing spin flop transitions in hematite."
 type: news
 categories: [news, 2025]
+og_image: /assets/nsdf/og/nsdf-intersect.jpg
 ---
 **Commissioning On-the-Fly Science: Runtime Steering and AI Integration Pinpoint Spin Flop Transitions in α-Fe2O3**
 

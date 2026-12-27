@@ -5,6 +5,7 @@ image: /assets/nsdf/use_cases/darkmatter.png
 image_alt: "Dark Matter Data"
 description: "AI-assisted discovery helps researchers search massive detector archives for rare and scientifically valuable events."
 categories: [physics, data]
+og_image: /assets/nsdf/og/darkmatter.jpg
 ---
 
 Dark matter remains one of the greatest mysteries in physics, yet many valuable datasets are difficult to access because they rely on proprietary data formats and specialized software. NSDF transforms the publicly available R76 calibration dataset into an open, interoperable resource by providing modern data formats, interactive visualization, and scalable analysis tools. Researchers from physics, computer science, and data science can now explore, analyze, and build new workflows without relying on collaboration-specific software.

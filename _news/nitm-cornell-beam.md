@@ -6,6 +6,7 @@ image_alt: ""
 description: "An X-ray experiment at Cornell recently did something unusual: It decided for itself where to take its next measurement.."
 type: NSDF-in-media
 categories: [NSDF-Media, 2026]
+og_image: /assets/nsdf/og/nitm-cornell-beam.jpg
 ---
 
 ## Where the Beam Points Next: Autonomous Experiments Take Shape at CHESS ##

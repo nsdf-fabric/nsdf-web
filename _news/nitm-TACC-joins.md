@@ -6,6 +6,7 @@ image_alt: ""
 description: "TACC joins NSDF, helping transform the pilot project into a national-scale cyberinfrastructure and service under NSF’s Integrated Data Systems and Services (IDSS) program"
 type: NSDF-in-media
 categories: [NSDF-Media, 2026]
+og_image: /assets/nsdf/og/nitm-TACC.jpg
 ---
 
 ## TACC Joins Effort To Build AI-Driven National Data Science Fabric ##

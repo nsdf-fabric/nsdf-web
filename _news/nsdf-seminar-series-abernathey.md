@@ -10,6 +10,7 @@ event_date: "Thursday, April 28, 2022"
 event_date_abbr: "APR"
 event_day: "28"
 location: "Virtual"
+og_image: /assets/nsdf/og/abernathey.jpg
 ---
 
 ## Pangeo Forge — Crowdsourcing Analysis Ready Data in the Cloud

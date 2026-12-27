@@ -6,6 +6,7 @@ image_alt: "NSDF Summit 2026 participants"
 description: "Explore photographs from the NSDF Summit on Federated Autonomous Science in Chicago."
 type: news
 categories: [news, events, 2026]
+og_image: /assets/nsdf/og/NSDF_Conference_Group.jpg
 ---
 
 <style>

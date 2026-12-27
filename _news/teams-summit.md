@@ -7,6 +7,7 @@ image_alt: "TEAMS Summit"
 description: "NSDF presented partnerships and scientific advancements at the Tennessee Advanced Materials Summit (TEAMS) in Knoxville, Tennessee."
 type: news
 categories: [news, 2025]
+og_image: /assets/nsdf/og/teams-summit.jpg
 ---
 Jack Marquez, a researcher for the National Science Data Fabric (NSDF), presented recent NSDF partnerships and scientific advancements during the Tennessee Advanced Materials Summit (TEAMS) in Knoxville, Tennessee.
 

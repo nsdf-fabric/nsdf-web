@@ -7,6 +7,7 @@ image_alt: "SC25"
 description: "NSDF participated in expert panel on Sustainable AI and HPC at SC25."
 type: news
 categories: [news, 2025]
+og_image: /assets/nsdf/og/nsdf-at-sc25.jpg
 ---
 At SC25, the National Science Data Fabric (NSDF) joined leading experts in high-performance computing, AI, and emerging technologies for a panel titled "Rethink Computing: Pioneering Next-Level Architectures for Sustainable AI and HPC." The diverse panel included members from industry, national labs, and academic institutions, as they sought to address a significant problem in HPC: as AI and HPC workloads continue to grow, traditional electronic systems face mounting limitations in power consumption, data movement, and scalability. Thus, to push beyond exascale and allow for the future of sustainable HPC and AI, we need advanced, data-centric infrastructure to support the transition to next-generation computing architectures.
 

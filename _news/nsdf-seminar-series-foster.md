@@ -10,6 +10,7 @@ event_date: "Thursday, May 26, 2022"
 event_date_abbr: "MAY"
 event_day: "26"
 location: "Virtual"
+og_image: /assets/nsdf/og/ian_foster.jpg
 ---
 
 ## A Global Research Data Platform: How Globus Services Enable Scientific Discovery

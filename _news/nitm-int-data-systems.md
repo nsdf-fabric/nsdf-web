@@ -6,6 +6,7 @@ image_alt: ""
 description: "The U.S. National Science Foundation today announced $83 million in awards through the Integrated Data Systems and Services (IDSS) program."
 type: NSDF-in-media
 categories: [NSDF-Media, 2026]
+og_image: /assets/nsdf/og/nitm-int-data-systems.jpg
 ---
 
 ## NSF announces $83M investment in integrated data systems and services to advance AI-driven science and strengthen U.S. research infrastructure ##

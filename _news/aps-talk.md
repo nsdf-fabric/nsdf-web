@@ -10,6 +10,7 @@ event_date: "Monday, November 29, 2021"
 event_date_abbr: "NOV"
 event_day: "29"
 location: "Argonne National Laboratory (Virtual)"
+og_image: /assets/nsdf/og/pascucci.jpg
 ---
 
 ## The National Science Data Fabric: Democratizing Data Access for Science and Society

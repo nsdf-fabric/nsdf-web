@@ -7,6 +7,7 @@ image_alt: "SC25 Panel on Autonomous Science Labs"
 description: "NSDF highlighted at SC25 panel on Interconnected Autonomous Science Labs empowered by HPC and Intelligent Agents."
 type: news
 categories: [news, 2025]
+og_image: /assets/nsdf/og/nsdf-at-autonomoussc25.jpg
 ---
 At SC25, Michela Taufer, Co-PI of the National Science Data Fabric (NSDF) joined a group of experts to explore how autonomous science, AI-driven experimentation, and high-performance computing (HPC) are converging to accelerate discovery. The birds of a feather talk was titled, "Interconnected Autonomous Science Labs Empowered by HPC and Intelligent Agents," and was proudly sponsored by the University of Tennessee, Argonne National Laboratory, NVIDIA, Microsoft, and Oak Ridge National Laboratory.
 

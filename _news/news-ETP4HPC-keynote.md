@@ -6,6 +6,7 @@ image_alt: "ETP4HPC-conference-img"
 description: "NSDF Principal Investigator Dr. Michela Taufer, MathWorks Professor in the Tickle College of Engineering at the University of Tennessee, Knoxville, has been invited to give a keynote at the ETP4HPC Annual Conference 2027."
 type: news
 categories: [news, 2026]
+og_image: /assets/nsdf/og/ETP4HPC-conf.jpg
 ---
 ## NSDF PI Michela Taufer to Deliver Keynote at ETP4HPC Annual Conference 2027 ##
 NSDF Principal Investigator Dr. Michela Taufer, MathWorks Professor in the Tickle College of Engineering at the University of Tennessee, Knoxville, has been invited to give a keynote at the ETP4HPC Annual Conference 2027. The conference takes place 9–10 February 2027 at the Van der Valk Hotel in Sassenheim-Leiden, the Netherlands, near Amsterdam Airport.  

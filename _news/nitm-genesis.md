@@ -6,6 +6,7 @@ image_alt: ""
 description: "Agency’s tiered IDSS awards link scientific repositories to NAIRR as $5B Genesis Mission expands."
 type: NSDF-in-media
 categories: [NSDF-Media, 2026]
+og_image: /assets/nsdf/og/nitm-genesis.jpg
 ---
 
 ## NSF Invests $83M Data Backbone Powering AI-for-Science Alongside Genesis Mission ##

@@ -8,6 +8,7 @@ image_alt: "nsf-logo"
 description: "The National Science Data Fabric (NSDF) leadership team will engage the scientific community at SC26 through a Birds of a Feather (BoF) session titled 'Building the Scientific Data Fabric Community for AI-Driven Discovery'."
 type: news
 categories: [news, 2026]
+og_image: /assets/nsdf/og/bof_building_poster.jpg
 ---
 ## NSDF Team to Lead SC26 Discussion on a Scientific Data Fabric for AI-Driven Discovery ##
 The <a href= "https://nationalsciencedatafabric.org" target="_blank">National Science Data Fabric (NSDF)</a> leadership team will engage the scientific community at SC26 through a Birds of a Feather (BoF) session titled “Building the Scientific Data Fabric Community for AI-Driven Discovery.” The session is part of the ongoing work of the NSF-funded NSDF to connect scientific infrastructure and broaden access to data.  

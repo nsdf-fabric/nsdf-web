@@ -5,6 +5,7 @@ image: /assets/nsdf/use_cases/somospie.png
 image_alt: "SOMOSPIE soil moisture prediction workflow"
 description: "SOMOSPIE combines satellite measurements with terrain, climate, and environmental data to generate fine-resolution soil moisture predictions through NSDF."
 categories: [earth, data]
+og_image: /assets/nsdf/og/somospie.jpg
 ---
 
 Soil moisture shapes crop health, wildfire risk, water availability, and ecosystem behavior, yet satellite observations are often too coarse or incomplete for local decision-making. SOMOSPIE combines satellite measurements with terrain, climate, and environmental data to generate fine-resolution soil moisture predictions. Through NSDF, these distributed datasets and machine-learning workflows become easier to access, execute, visualize, and reuse across computing environments.

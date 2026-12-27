@@ -5,6 +5,7 @@ image: /assets/nsdf/use_cases/chess.png
 image_alt: "ORNL Neutron Scattering"
 description: "Adaptive measurements focus on the most informative regions using remote AI recommendations and live experiment data."
 categories: [materials, facilities]
+og_image: /assets/nsdf/og/chess.jpg
 ---
 
 AI-guided synchrotron experiments adapt measurements as data are collected, allowing researchers to focus on the most informative regions of a sample instead of following a fixed scan. At the CHESS synchrotron, NSDF connects beamline measurements, AI services, persistent storage, and live visualization into a unified workflow that enables scientists to monitor, steer, and analyze experiments in near real time while preserving a complete record of the experiment.

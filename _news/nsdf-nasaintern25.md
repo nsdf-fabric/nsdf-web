@@ -7,6 +7,7 @@ image_alt: "Aashish Panta"
 description: "NSDF member Aashish Panta accepted into a NASA JPL summer internship working on machine learning, LLMs, and climate science."
 type: news
 categories: [news, 2025]
+og_image: /assets/nsdf/og/aashish25.jpg
 ---
 We're thrilled to announce that Aashish Panta, one of the key members of the National Science Data Fabric (NSDF), has been accepted into a prestigious summer internship at NASA's Jet Propulsion Laboratory (JPL)! This opportunity places Aashish at the forefront of cutting-edge research in machine learning, large language models (LLMs), and climate science.
 

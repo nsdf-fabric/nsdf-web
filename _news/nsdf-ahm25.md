@@ -8,6 +8,7 @@ type: event
 categories: [events, 2025]
 event_date: "May 5–7, 2025"
 location: "San Diego Supercomputer Center, La Jolla, CA"
+og_image: /assets/nsdf/og/ahm25.jpg
 ---
 
 The National Science Data Fabric (NSDF) is an NSF-supported pilot that connects an open network of institutions, including minority-serving institutions, by constructing a continuous integration platform for equitable data use and data-driven sciences.

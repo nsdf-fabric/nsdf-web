@@ -7,6 +7,7 @@ image_alt: "CCGrid 2025"
 description: "NSDF team named finalist in the SCALE Challenge at CCGrid 2025 for scalable climate data analysis."
 type: news
 categories: [news, 2025]
+og_image: /assets/nsdf/og/ccgrid25.jpg
 ---
 We are proud to announce that the National Science Data Fabric (NSDF) team has been selected as one of the five finalists in the SCALE Challenge at CCGrid 2025, to be held in Kristiansand, Norway.
 

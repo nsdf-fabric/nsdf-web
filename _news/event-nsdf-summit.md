@@ -29,6 +29,7 @@ featured_points:
   - icon: "♜"
     title: "Expected Outcomes"
     text: "Building partnerships to identify shared infrastructure gaps, candidate pilot projects, and priorities for coorindated investment."
+og_image: /assets/nsdf/og/chicago-Summit26.jpg
 ---
 
 ## Overview

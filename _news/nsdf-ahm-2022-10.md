@@ -8,6 +8,7 @@ type: event
 categories: [events, 2022]
 event_date: "October 11–12, 2022"
 location: "Thomas S. Monson Center, University of Utah, Salt Lake City, UT"
+og_image: /assets/nsdf/og/session1_pascucci.jpg
 ---
 
 The second National Science Data Fabric (NSDF) in-person meeting was held on October 11–12, 2022 at the Thomas S. Monson Center at the University of Utah in Salt Lake City, in conjunction with the [IEEE eScience conference](https://www.escience-conference.org/2022/).

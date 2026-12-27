@@ -8,6 +8,7 @@ type: event
 categories: [events, 2024]
 event_date: "February 28 – March 1, 2024"
 location: "San Diego Supercomputer Center, La Jolla, CA"
+og_image: /assets/nsdf/og/ahm24.jpg
 ---
 
 The fourth National Science Data Fabric (NSDF) in-person meeting was held at the San Diego Supercomputer Center in La Jolla, California on February 28–March 1, 2024.

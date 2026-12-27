@@ -10,6 +10,7 @@ event_date: "Tuesday, May 23, 2023"
 event_date_abbr: "MAY"
 event_day: "23"
 location: "Virtual"
+og_image: /assets/nsdf/og/ana.jpg
 ---
 
 ## The Pathway to Implementing the UNESCO Recommendation on Open Science

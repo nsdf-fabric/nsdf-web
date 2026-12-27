@@ -6,6 +6,7 @@ image_alt: ""
 description: "Voting is open through October 2, 2026. NSDF is a finalist for the 2026 HPCwire Readers’ Choice Award."
 type: news
 categories: [news, 2026]
+og_image: /assets/nsdf/og/hpcwire-award.jpg
 ---
 
 ## NSDF Collaboration Named Finalist for 2026 HPCwire Readers’ Choice Award ##

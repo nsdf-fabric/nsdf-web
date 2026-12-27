@@ -6,6 +6,7 @@ image_alt: ""
 description: "A project led by Michela Taufer, MathWorks Professor in the Tickle College of Engineering at the University of Tennessee, Knoxville, has been awarded $9 million by the National Science Foundation."
 type: NSDF-in-media
 categories: [NSDF-Media, 2026]
+og_image: /assets/nsdf/og/nitm-ai-driven.jpg
 ---
 
 ## Taufer Leads Team Awarded $9M by NSF To Enable US Transition to AI-Driven Discovery ##

@@ -6,6 +6,7 @@ summary: Discover the latest news, collaborations, events, and progress across N
 cover_image: /assets/nsdf/newsletters/fall_winter_2026.png
 cover_alt: NSDF Quarterly Newsletter — Winter / Fall 2026
 featured: true
+og_image: /assets/nsdf/og/fall_winter_2026.jpg
 ---
 <!-- Introduction Section -->
 <section class="newsletter-content" aria-labelledby="welcome-heading">

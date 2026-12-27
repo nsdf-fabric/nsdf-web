@@ -6,6 +6,7 @@ image_alt: ""
 description: "The channel gives researchers, students and partners one place to watch talks, tutorials and updates from across the NSDF community, wherever they are"
 type: news
 categories: [news, 2026]
+og_image: /assets/nsdf/og/youtube-logo.jpg
 ---
 
 ## NSDF launches YouTube channel ##

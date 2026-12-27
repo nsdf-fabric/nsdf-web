@@ -28,3 +28,9 @@ defaults:
 
 exclude:
   - README.md
+  - scripts
+
+# Used to build absolute URLs for Open Graph / social preview tags (see _includes/head.html)
+url: https://nationalsciencedatafabric.org
+title: "NSDF | Accelerating Scientific Discovery"
+og_default_image: /assets/nsdf/og/NSDF_Conference_Group.jpg

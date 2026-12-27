@@ -6,6 +6,7 @@ image_alt: "Valerio Pascucci"
 description: "The NSF awarded a $5.6 million pilot project to the University of Utah's SCI Institute to build the National Science Data Fabric, democratizing access to large-scale scientific data."
 type: news
 categories: [news, 2021]
+og_image: /assets/nsdf/og/pascucci.jpg
 ---
 
 The University of Utah's Scientific Computing and Imaging (SCI) Institute is leading a new initiative to democratize data access.

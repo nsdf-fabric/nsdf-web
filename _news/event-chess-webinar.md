@@ -25,6 +25,7 @@ featured_points:
   - icon: "♜"
     title: "End-to-End Insights & Q&A"
     text: "Featuring four focused talks from ORNL, CHESS, UT, and University of Utah researchers on the science, experimental work, and computing with 25 minutes of live Q&A."
+og_image: /assets/nsdf/og/chess-webinar.jpg
 ---
 
 ## Inside an Autonomous Experiment: Webinar on January 15

@@ -8,6 +8,7 @@ type: event
 categories: [events, 2023]
 event_date: "April 12–13, 2023"
 location: "San Diego Supercomputer Center, La Jolla, CA"
+og_image: /assets/nsdf/og/monzani.jpg
 ---
 
 The third National Science Data Fabric (NSDF) in-person meeting was held at the San Diego Supercomputer Center in La Jolla, California on April 12-13, 2023.

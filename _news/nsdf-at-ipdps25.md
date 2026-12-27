@@ -7,6 +7,7 @@ image_alt: "IPDPS 2025"
 description: "NSDF leads a tutorial at IPDPS 2025 on strategies for large-scale data analysis using the National Science Data Fabric."
 type: news
 categories: [news, 2025]
+og_image: /assets/nsdf/og/ipdps25.jpg
 ---
 The National Science Data Fabric (NSDF) will be featured at IPDPS 2025 through a tutorial titled **Strategies for Large-Scale Data Analysis with the National Science Data Fabric (NSDF)**. This tutorial will be held on Tuesday, June 3, and Wednesday, June 4, during the afternoon sessions.
 

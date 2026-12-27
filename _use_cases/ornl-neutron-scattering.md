@@ -16,6 +16,7 @@ featured_points:
   - icon: "♜"
     title: "The Impact"
     text: "Adaptive experiments focus beam time on the most informative measurements and accelerate discovery."
+og_image: /assets/nsdf/og/ornl.jpg
 ---
 
 AI-guided neutron experiments replace fixed measurement plans with adaptive decision making. As experimental data are collected, AI recommends the next measurement while scientists monitor the evolving experiment in real time. The National Science Data Fabric (NSDF) serves as the digital backbone that connects facility instruments, AI services, computing, and live dashboards, making experiments observable, persistent, and reusable without changing facility operations or compromising security.

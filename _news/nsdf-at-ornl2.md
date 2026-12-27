@@ -7,6 +7,7 @@ image_alt: "ORNL POWGEN"
 description: "NSDF × INTERSECT returned to ORNL to execute a second AI-guided powder diffraction experiment on POWGEN."
 type: news
 categories: [news, 2025]
+og_image: /assets/nsdf/og/nsdf-at-ornl-2.jpg
 ---
 Scaling from one beamline to many. We're turning live experiments into "on-the-fly" science. By connecting instruments to AI, secure data services, and standardized workflows, teams can analyze results as they arrive and automatically steer the next measurement. Building on our June 4, 2025, debrief and the first autonomous run targeting spin-flop transitions in α-Fe₂O₃ (hematite), NSDF × INTERSECT returned to ORNL to execute a second AI-guided, runtime-steered powder diffraction experiment, but this time on POWGEN, ORNL's general-purpose neutron powder diffractometer. This follow-up focused on generalizing the pattern from a single-instrument demonstration to a portable, facility-ready workflow.
 

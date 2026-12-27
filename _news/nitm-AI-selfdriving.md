@@ -6,6 +6,7 @@ image_alt: ""
 description: "Researchers at ORNL and UTK took a step toward the autonomous research laboratory of the future in a study that used AI to guide data collection in real time"
 type: NSDF-in-media
 categories: [NSDF-Media, 2026]
+og_image: /assets/nsdf/og/nitm-selfdriving.jpg
 ---
 
 ## AI powers self-driving science: ORNL, University of Tennessee collaborate on autonomous beamline study ##

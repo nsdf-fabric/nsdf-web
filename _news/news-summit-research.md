@@ -6,6 +6,7 @@ image_alt: ""
 description: "NSDF brought together researchers, national laboratory scientists, academic leaders, and research infrastructure experts on October 19"
 type: news
 categories: [events, 2026]
+og_image: /assets/nsdf/og/NSDF_Conference_Group.jpg
 ---
 
 ## NSDF Summit 2026 Brings Research Community Together in Chicago to Advance Federated Autonomous Science ##

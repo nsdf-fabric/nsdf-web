@@ -10,6 +10,7 @@ event_date: "Thursday, October 19, 2023"
 event_date_abbr: "OCT"
 event_day: "19"
 location: "Virtual"
+og_image: /assets/nsdf/og/jacobs_cover.jpg
 ---
 
 ## Cyberinfrastructure in Paradise: Enabling Science and Community Impact at the University of Hawaii

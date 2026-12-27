@@ -7,6 +7,7 @@ image_alt: "2024 NSDF Fellows cohort"
 description: "NSDF selects fifteen NSDF Fellows for SC24, more than doubling last year's cohort, to champion data democratization."
 type: news
 categories: [news, 2024]
+og_image: /assets/nsdf/og/sc24.jpg
 ---
 Top row: Aashish Panta, Alper Sahistan, Amy Roberts, Gabriel Owusu; middle row: Harshita Sahni, Hanieh Toutouni, Kaleb Gibson, Kin NG, Michael Sutherlin, Nigel Tan, Darren Petty Jr.; bottom row: Rishita Bansal, Paula Olaya, Isaac Arkorful, Sandra Eddie.
 

@@ -7,6 +7,7 @@ image_alt: "NSDF Webinar Tutorial"
 description: "Tutorial on using NSDF services for end-to-end analysis and visualization of large scientific data, presented by Dr. Michela Taufer and Dr. Valerio Pascucci."
 type: event
 categories: [events, 2024]
+og_image: /assets/nsdf/og/tutorial_series_cover.jpg
 ---
 **Date:** Wednesday, Apr 10, 2024, at 12:30 pm ET / 11:30 am CT / 10:30 am MT / 9:30 am PT
 

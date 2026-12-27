@@ -7,6 +7,7 @@ image_alt: "DOE Data Days"
 description: "NSDF presented AI-guided beamline experiments at DOE Data Days with INTERSECT at ORNL and CHESS."
 type: news
 categories: [news, 2026]
+og_image: /assets/nsdf/og/nsdf-at-doedatadays.jpg
 ---
 At the DOE Data Days, the National Science Data Fabric (NSDF) presented collaborative work with INTERSECT at Oak Ridge National Laboratory (ORNL) and the Cornell High Energy Synchrotron Source (CHESS) on AI-guided beamline experiments. The work demonstrates how NSDF streams experimental data to HPC resources where surrogate AI models guide measurements in real time, enabling a digital-twin loop of measurement → model → decision.
 

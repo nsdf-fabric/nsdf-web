@@ -6,6 +6,7 @@ image_alt: ""
 description: "Purdue’s Rosen Center for Advanced Computing (RCAC) has recently secured funding as a partner on multiple National Science Foundation (NSF) grants. The grants come from the Integrated Data Systems and Services (IDSS) program."
 type: NSDF-in-media
 categories: [NSDF-Media, 2026]
+og_image: /assets/nsdf/og/nitm-purdue.jpg
 ---
 
 ## Purdue enables AI- and data- cyberinfrastructure, partners in multiple newly awarded NSF projects ##

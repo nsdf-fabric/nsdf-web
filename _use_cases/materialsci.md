@@ -5,6 +5,7 @@ image: /assets/nsdf/use_cases/materialsci.jpg
 image_alt: "Material Science Dashboard"
 description: "AI-assisted discovery helps researchers search massive detector archives for rare and scientifically valuable events."
 categories: [materials]
+og_image: /assets/nsdf/og/materialsci.jpg
 ---
 
 Porous materials are used in applications ranging from lightweight engineering structures and catalysts to biomedical materials. Understanding how they deform and fail, however, requires processing massive synchrotron X-ray tomography datasets. NSDF enables researchers to reconstruct, visualize, and analyze their internal structure at scale, transforming terabytes of experimental images into interactive 2D and 3D views that reveal cracking, pore collapse, and structural evolution.

@@ -6,6 +6,7 @@ image_alt: ""
 description: "Join NSDF at SC23 in Denver for two panels and a BoF on data democratization, converged computing, and the National Science Data Fabric."
 type: news
 categories: [news, 2023]
+og_image: /assets/nsdf/og/sc23.jpg
 ---
 
 **Denver: Nov 12 - Nov 17**

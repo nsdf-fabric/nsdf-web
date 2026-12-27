@@ -6,6 +6,7 @@ image_alt: ""
 description: "Two posters featuring new NSDF services were accepted at the 2022 ACM International Symposium on High-Performance Parallel and Distributed Computing."
 type: news
 categories: [news, 2022]
+og_image: /assets/nsdf/og/NSDF-FUSE-HPDC2022-Poster.jpg
 ---
 
 Two posters by NSDF members — Paula Olaya (UTK), Jakob Luettgau (UTK), Naweiluo Zhou (UTK), Giorgio Scorzelli (UofUtah), Jay Lofstead (Sandia Lab), Valerio Pascucci (UofUtah), and Michela Taufer (UTK) — featuring new NSDF services were accepted by the *2022 ACM International Symposium on High-Performance Parallel and Distributed Computing* ([HPDC](https://www.hpdc.org/)).

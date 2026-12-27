@@ -5,6 +5,7 @@ image: /assets/nsdf/use_cases/climate.png
 image_alt: "OpenVisus Nasa Dashboard"
 description: "High-performance analytics and AI connect large climate collections with scalable scientific workflows."
 categories: [earth, data]
+og_image: /assets/nsdf/og/climate.jpg
 ---
 
 Modern climate science relies on petabytes of simulation and observational data, but analyzing these datasets at full resolution is often prohibitively expensive. NSDF enables scientists to work at the fidelity required for their analysis—reducing storage, data movement, and computation by orders of magnitude while preserving the scientific accuracy needed for climate research.

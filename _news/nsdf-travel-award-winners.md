@@ -6,6 +6,7 @@ image_alt: "NSDF SC23 Travel Award Winners"
 description: "The NSDF Pilot introduced the winners of its inaugural SC travel awards, enabling students and early career researchers to attend SC23 in Denver."
 type: news
 categories: [news, 2023]
+og_image: /assets/nsdf/og/award.jpg
 ---
 
 The NSDF Pilot is delighted to introduce the winners of its inaugural SC travel awards. Aligned with the NSDF's mission of democratizing data delivery, these travel awards will enable a diverse cohort of students, early career researchers, and faculty/staff at Minority-Serving Institutions to attend SC23 in Denver, November 12-17.

@@ -5,6 +5,7 @@ image: /assets/nsdf/use_cases/geotiled.png
 image_alt: "GEOtiled terrain parameter visualization"
 description: "GEOtiled enables high-resolution terrain parameter production at continental scale through parallel tile processing and progressive data access."
 categories: [earth, data]
+og_image: /assets/nsdf/og/geotiled.jpg
 ---
 
 High-resolution terrain information is essential for studying water movement, agriculture, forests, hazards, and ecosystems, but producing it across large geographic regions is computationally expensive. GEOtiled divides massive Digital Elevation Models into manageable tiles and processes them in parallel, enabling researchers to generate, store, visualize, and reuse detailed terrain parameters at regional and continental scales while preserving scientific accuracy.

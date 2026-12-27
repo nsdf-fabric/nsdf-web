@@ -7,6 +7,7 @@ image_alt: "NSDF Fellows"
 description: "NSDF is accepting applications for fellows to attend SC24 in Atlanta, GA, with travel support up to $2,000."
 type: news
 categories: [news, 2024]
+og_image: /assets/nsdf/og/sc23fellows.jpg
 ---
 In response to the great success of our fellowship program at SC23, we are delighted to announce that the National Science Data Fabric (NSDF) is currently accepting applications for new fellows to attend SC24 in Atlanta, GA, November 17-22, 2024.
 

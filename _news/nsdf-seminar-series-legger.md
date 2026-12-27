@@ -10,6 +10,7 @@ event_date: "Thursday, March 23, 2023"
 event_date_abbr: "MAR"
 event_day: "23"
 location: "Virtual"
+og_image: /assets/nsdf/og/legger.jpg
 ---
 
 ## Large (Hadron Collider) and Big (Data Science)

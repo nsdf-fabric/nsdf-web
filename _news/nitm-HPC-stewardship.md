@@ -6,6 +6,7 @@ image_alt: ""
 description: "Integrating HPC into classrooms at smaller institutions relies on strong ecosystem support (such as low-friction onboarding, responsive human help, and curated datasets) rather than just advanced hardware."
 type: NSDF-in-media
 categories: [NSDF-Media, 2026]
+og_image: /assets/nsdf/og/nitm-HPC-stewardship.jpg
 ---
 
 ## Turning HPC Stewardship into Research Opportunities ##

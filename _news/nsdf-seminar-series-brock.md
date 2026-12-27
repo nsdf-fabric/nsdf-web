@@ -10,6 +10,7 @@ event_date: "Tuesday, December 12, 2023"
 event_date_abbr: "DEC"
 event_day: "12"
 location: "Virtual"
+og_image: /assets/nsdf/og/brock_cover.jpg
 ---
 
 ## Big Data at Synchrotron X-ray User Facilities: Challenges and Opportunities

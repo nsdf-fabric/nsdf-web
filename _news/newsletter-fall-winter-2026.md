@@ -6,6 +6,7 @@ image_alt: "newsletter-fallwinter-2026-img"
 description: "The Fall/Winter 2026 issue of the National Science Data Fabric (NSDF) newsletter is now available."
 type: news
 categories: [news, 2026]
+og_image: /assets/nsdf/og/news-newsletter-FW-2026.jpg
 ---
 ## NSDF Fall/Winter 2026 Newsletter ##
 
